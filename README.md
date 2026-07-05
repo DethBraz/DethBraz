@@ -5,7 +5,6 @@
 **Java Back-end Developer** · Fiscal & Accounting Domain
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-deusdeth--braz-0077B5?style=flat-square&logo=linkedin)](https://linkedin.com/in/deusdeth-braz)
-[![Portfolio](https://img.shields.io/badge/Portfolio-deth--braz.vercel.app-black?style=flat-square&logo=vercel)](https://deth-braz.vercel.app)
 [![Email](https://img.shields.io/badge/Email-contatodeusdeth@gmail.com-D44638?style=flat-square&logo=gmail)](mailto:contatodeusdeth@gmail.com)
 
 </div>
