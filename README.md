@@ -69,17 +69,6 @@ A solução foi tratar as tabelas de alíquota como **dados versionados por vig�
 
 ---
 
-### Estatísticas do GitHub
-
-<div align="center">
-
-![Estatísticas do GitHub de Deusdeth](https://github-readme-stats.vercel.app/api?username=DethBraz&show_icons=true&theme=dark&hide_border=true&count_private=true)
-![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=DethBraz&layout=compact&theme=dark&hide_border=true)
-
-</div>
-
----
-
 <div align="center">
 
 *"Bom software para finanças começa por entender de finanças."*
